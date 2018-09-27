@@ -34,7 +34,7 @@ Das Material in der Dropbox kann auch eingebaut werden:
 - Max (9?)
 - Laura (13, 3)
 
-Die Ergebnisse können dann auf diesem branch in einen extra Ordner hochgeladen werden (vgl. Beispiel Max). Auf der Homepage wird dann versucht die Dateien zu verlinken.
+Die Ergebnisse können dann auf dem "Active branch" in einen extra Ordner hochgeladen werden (vgl. Beispiel Kleebaue). Auf der Homepage wird dann versucht die Dateien zu verlinken.
 
 ### Project Information (Status)
 
