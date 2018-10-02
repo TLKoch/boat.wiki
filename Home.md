@@ -42,4 +42,5 @@ Die Ergebnisse können dann auf dem 2. Zweig "Active branches" hochgeladen werde
 - Die "See"-fahrt steht noch aus, deshalb gibt es noch keine Daten zur Beispielsauswertung.
 - Vorher müssen einige Stecker auf dem Board für die Sensorik neu gesteckt werden, da sie locker geworden sind.
   Prototypeboards sind bestellt, so könnten die Stecker auch gleich gelötet werden um das zu verhindern.
+- Die Drohnen-Tagung am 12. Oktober im Senckenberg-Institut in Frankfurt wurde leider abgesagt.
 
