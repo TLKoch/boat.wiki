@@ -32,7 +32,8 @@ Das Material in der Dropbox kann auch eingebaut werden:
 #### Let us know what you´re working on:
 
 - Max (9?)
-- Laura (13, 3)
+- Laura (13, 3, 1)
+- Collin (10)
 
 Die Ergebnisse können dann auf dem 2. Zweig "Active branches" hochgeladen werden (vgl. Beispiel "cam"). Auf der Homepage wird dann versucht die Dateien zu verlinken.
 
