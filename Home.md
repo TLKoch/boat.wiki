@@ -39,9 +39,10 @@ Die Ergebnisse können dann auf dem 2. Zweig "Active branches" hochgeladen werde
 
 ### Project Information (latest Status, please edit if not correct)
 
-- "See"-fahrt zur ersten Datenaufnahme hat noch nicht stattgefunden, da an dem Tag noch einige Vorbereitungen getroffen werden mussten. Ein erster Test vor der Uni mit Sensorik am Boot ist aber gut gelaufen.
+- "See"-fahrt zur ersten Datenaufnahme hat noch nicht stattgefunden, da an dem Tag noch einige Vorbereitungen getroffen werden mussten. Ein erster Test vor der Uni mit Sensorik am Boot und autonomer Fahrt ist aber gut gelaufen.
 - Die "See"-fahrt steht noch aus, deshalb gibt es noch keine Daten zur Beispielsauswertung.
-- Vorher müssen einige Stecker auf dem Board für die Sensorik neu gesteckt werden, da sie locker geworden sind.
-  Prototypeboards sind bestellt, so könnten die Stecker auch gleich gelötet werden um das zu verhindern.
+- Vorher muss das Setting auf dem Breadboard für die Sensorik überprüft werden, da sie locker geworden sind.
+  Das Raspi - Bildschirm - Problem muss gelöst werden, Anschließen an Bildschirm funktioniert gerade nicht?!?
+  Prototypeboards sind bestellt, so könnten die Stecker auch gleich gelötet werden um künftige Probleme zu verhindern.
 - Die Drohnen-Tagung am 12. Oktober im Senckenberg-Institut in Frankfurt wurde leider abgesagt.
 
